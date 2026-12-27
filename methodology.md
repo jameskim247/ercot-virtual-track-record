@@ -2,7 +2,7 @@
 
 [Results](README.md) · [Investor brief](investor-brief.pdf) · [CSV definitions](data/README.md)
 
-**Simulation · January 1, 2023 – December 18, 2026**. These results replace the previous reporting format. Changes to strategy selection, sizing, clearing and charges make earlier series unsuitable for splicing into this record.
+**Simulation · January 1, 2023 – December 25, 2026**. These results replace the previous reporting format. Changes to strategy selection, sizing, clearing and charges make earlier series unsuitable for splicing into this record.
 
 ## Market inputs and coverage
 
@@ -12,7 +12,7 @@ A cleared demand bid buys at the day-ahead price and sells at the real-time pric
 - **Long** — Focuses on buying day-ahead where real-time prices are expected to be higher.
 - **Short** — Focuses on selling day-ahead where real-time prices are expected to be lower.
 
-Each hourly simulation nets sales against purchases for the seller charge. The account also includes bid charges and monthly debt allocations. Bid credit depends on a factor derived from earlier clearing values. Seller assessments, debt rates and participant credit terms are estimates. Impact is estimated from October 2026 for portfolios and from October 26 for individual strategies. Actual seller charges may vary.
+Each hourly simulation nets sales against purchases for the seller charge. The account also includes bid charges and monthly debt allocations. Bid credit depends on a factor derived from earlier clearing values. Seller assessments, debt rates and participant credit terms are estimates. Impact is estimated from October 2026 for portfolios and from October 26 for individual strategies. Actual seller charges may vary. From December 19, the Long sizing calculation uses recovered credit inputs. Replaying the two preceding dates with those inputs changed some quantities. Prior results are preserved.
 
 Price impact is the modeled change in clearing price caused by the submitted orders. A portfolio is evaluated as one account, including interacting orders and common charges. Its results cannot be reproduced by adding the component returns. Historical market data cannot establish actual incremental fills, participant-specific credit terms or final invoices.
 
@@ -22,11 +22,11 @@ For the reference size, operating funding is the greater of a $1M planning floor
 
 | Choice | Operating | Reserve | Funding | Adverse P&L / year | Adverse Sharpe | Adverse ROC |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Balanced | $1,621,671 | $318,142 | $1,939,813 | $526,667 | 2.33 | 25.22% |
-| Balanced + Long | $2,761,689 | $513,741 | $3,275,430 | $619,842 | 1.96 | 17.39% |
-| Long + Short | $2,656,837 | $642,332 | $3,299,170 | $632,985 | 1.86 | 17.16% |
-| Long | $1,000,000 | $198,709 | $1,198,709 | $247,951 | 1.58 | 17.73% |
-| Short | $1,966,934 | $483,310 | $2,450,243 | $446,945 | 1.55 | 17.04% |
+| Balanced | $1,621,671 | $318,142 | $1,939,813 | $523,461 | 2.32 | 25.06% |
+| Balanced + Long | $2,761,689 | $513,741 | $3,275,430 | $614,912 | 1.95 | 17.25% |
+| Long + Short | $2,656,837 | $642,332 | $3,299,170 | $624,069 | 1.84 | 16.92% |
+| Long | $1,000,000 | $198,709 | $1,198,709 | $245,854 | 1.57 | 17.58% |
+| Short | $1,966,934 | $483,310 | $2,450,243 | $440,104 | 1.53 | 16.78% |
 
 Annualized trading ROC equals average daily trading P&L times 365 divided by modeled funding. Calendar returns use each period’s actual P&L over that same fixed denominator. Figures exclude interest, financing, business overhead, taxes, management fees and partner compensation. The adverse sensitivity uses a funding denominator at least as large as the reference case.
 
@@ -36,6 +36,6 @@ A hosted pilot requires a separate replay with the desk’s budget, trade increm
 
 The strategies were developed with knowledge of 2023–2026. We evaluated three individual strategies and four combinations. This page shows selected results, including at most two portfolios. The selection favors historical winners. The record provides no independent test of future profitability.
 
-For inclusion, each calendar segment had to be profitable, as did the full record without its five largest daily gains. Maximum drawdown and worst daily loss could not exceed 20% and 10% of modeled funding. We also checked submission counts and required an adverse Sharpe of at least 1.0 and adverse trading ROC of at least 15%. The adverse scenario models reduced market depth and weaker trading results. It is a sensitivity test, not a loss bound.
+At selection, each calendar segment had to be profitable, as did the full record without its five largest daily gains. Maximum drawdown and worst daily loss could not exceed 20% and 10% of modeled funding. We also checked submission counts and required an adverse Sharpe of at least 1.0 and adverse trading ROC of at least 15%. The adverse scenario models reduced market depth and weaker trading results. It is a sensitivity test, not a loss bound.
 
-Eligible choices are ordered by the geometric mean of ordinary and adverse Sharpe and trading ROC. Sharpe equals mean daily trading P&L divided by its sample standard deviation times the square root of 365. It includes zero days and does not adjust for serial correlation. Maximum drawdown is the largest decline in cumulative P&L from the preceding high, including a zero opening balance. Correlations use daily P&L on matching dates.
+The original choices were ordered by the geometric mean of ordinary and adverse Sharpe and trading ROC. Sharpe equals mean daily trading P&L divided by its sample standard deviation times the square root of 365. It includes zero days and does not adjust for serial correlation. Maximum drawdown is the largest decline in cumulative P&L from the preceding high, including a zero opening balance. Correlations use daily P&L on matching dates.
