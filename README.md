@@ -5,8 +5,6 @@ These strategies buy and sell day-ahead energy at Texas hubs and other settlemen
 **Simulated results · January 1, 2023 – December 26, 2026 · 1,456 days**  
 After modeled price impact and settlement charges. The strategies were developed and ranked with knowledge of this history.
 
-Recent results include estimates. [Dates and basis](methodology.md#recent-results)
-
 [One-page brief](investor-brief.pdf) · [Daily records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-power-trading)
 
 ## Results
@@ -35,7 +33,7 @@ P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured aga
 | Long | $530,045 | $1,030,979 | $460,108 | $383,607 | $2,404,738 |
 | Short | $1,256,693 | $1,114,315 | $1,185,838 | $736,651 | $4,293,496 |
 
-Dollar results cover only the dates shown. Individual years are not annualized. Impact is estimated from October 2026 for portfolios and from October 26 for individual strategies. Actual seller charges may vary. From December 19, the Long sizing calculation uses recovered credit inputs. Replaying the two preceding dates with those inputs changed some quantities. Prior results are preserved.
+Dollar results cover only the dates shown. Individual years are not annualized. Price impact is modeled for strategies and portfolios. Actual seller charges may vary. Some Long orders use recovered credit inputs. A repeat calculation changed some quantities.
 
 ## Daily P&L correlation
 
@@ -53,4 +51,4 @@ The portfolios model all component orders in the same auction. They are alternat
 
 Historical simulations do not establish achievable fills or future returns. [CurrentIQ](https://currentiq.app/)
 
-[Daily commitments](commitments.csv) link simulated results to decisions recorded before the bidding cutoff. [How to verify](data/README.md#decision-verification)
+[Daily IDs](data/decisions.csv) · [How to verify a result](data/README.md#decision-verification)
