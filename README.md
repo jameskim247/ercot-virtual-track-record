@@ -2,7 +2,7 @@
 
 These strategies buy and sell day-ahead energy at Texas hubs and other settlement points for real-time settlement.
 
-**Simulated results · January 1, 2023 – December 31, 2026 · 1,461 days**  
+**Simulated results · January 1, 2023 – January 1, 2027 · 1,462 days**  
 After modeled price impact and settlement charges. The strategies were developed and ranked with knowledge of this history.
 
 [One-page brief](investor-brief.pdf) · [Daily records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-power-trading)
@@ -11,27 +11,25 @@ After modeled price impact and settlement charges. The strategies were developed
 
 | Choice | P&L / year | Sharpe | ROC | Max drawdown | Worst day | Positive months |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **[Balanced](data/strategies/balanced/daily.csv)** | $1.02M | 3.95 | 52.7% | -8.2% | -$126K | 41 / 48 |
-| **[Balanced + Long](data/portfolios/balanced-long/daily.csv)** | $1.49M | 4.13 | 45.5% | -7.8% | -$155K | 44 / 48 |
-| [Long + Short](data/portfolios/long-short/daily.csv) | $1.58M | 4.15 | 47.9% | -9.7% | -$185K | 42 / 48 |
-| [Long](data/strategies/long/daily.csv) | $609K | 3.35 | 50.8% | -8.3% | -$52K | 40 / 48 |
-| [Short](data/strategies/short/daily.csv) | $1.08M | 3.36 | 43.9% | -9.9% | -$156K | 42 / 48 |
+| **[Balanced](data/strategies/balanced/daily.csv)** | $1.02M | 3.95 | 52.7% | -8.2% | -$126K | 42 / 49 |
+| **[Balanced + Long](data/portfolios/balanced-long/daily.csv)** | $1.49M | 4.13 | 45.4% | -7.8% | -$155K | 44 / 49 |
+| [Long + Short](data/portfolios/long-short/daily.csv) | $1.58M | 4.15 | 47.9% | -9.7% | -$185K | 42 / 49 |
+| [Long](data/strategies/long/daily.csv) | $608K | 3.35 | 50.7% | -8.3% | -$52K | 40 / 49 |
+| [Short](data/strategies/short/daily.csv) | $1.08M | 3.36 | 43.9% | -9.9% | -$156K | 43 / 49 |
 
 P&L, Sharpe and return on capital (ROC) are annualized. Drawdown is measured against modeled funding. The first two rows led the ranking at the original selection date.
-
-**Included in the record** · December 1–31 · Balanced -$33,679.
 
 ![Cumulative simulated trading P&L and drawdown for Balanced and Balanced + Long](assets/performance.png)
 
 ## Trading P&L by year
 
-| Choice | 2023 | 2024 | 2025 | 2026 to Dec 31 | Total |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| Balanced | $1,199,066 | $984,338 | $1,192,596 | $716,391 | $4,092,392 |
-| Balanced + Long | $1,574,788 | $1,813,713 | $1,514,889 | $1,056,820 | $5,960,210 |
-| Long + Short | $1,675,147 | $1,997,720 | $1,540,210 | $1,117,621 | $6,330,699 |
-| Long | $530,045 | $1,030,979 | $460,108 | $416,769 | $2,437,901 |
-| Short | $1,256,693 | $1,114,315 | $1,185,838 | $751,367 | $4,308,212 |
+| Choice | 2023 | 2024 | 2025 | 2026 | 2027 to Jan 01 | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Balanced | $1,199,066 | $984,338 | $1,192,596 | $716,391 | $1,246 | $4,093,638 |
+| Balanced + Long | $1,574,788 | $1,813,713 | $1,514,889 | $1,056,820 | -$2,236 | $5,957,975 |
+| Long + Short | $1,675,147 | $1,997,720 | $1,540,210 | $1,117,621 | -$3,002 | $6,327,697 |
+| Long | $530,045 | $1,030,979 | $460,108 | $416,769 | -$3,267 | $2,434,634 |
+| Short | $1,256,693 | $1,114,315 | $1,185,838 | $751,367 | $417 | $4,308,629 |
 
 Dollar results cover only the dates shown. Individual years are not annualized. Price impact is modeled for strategies and portfolios. Actual seller charges may vary. Some Long orders use recovered credit inputs. A repeat calculation changed some quantities.
 
